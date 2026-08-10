@@ -1,0 +1,55 @@
+[
+  {
+    "id": 1,
+    "candidate": "I am a software developer with web and Android development experience. I have built and shipped a production-level web application.",
+    "expected_relevant_skills": [
+      "Web Development",
+      "Android Development"
+    ]
+  },
+  {
+    "id": 2,
+    "candidate": "I am an Android developer who has built mobile applications using Java.",
+    "expected_relevant_skills": [
+      "Android Development",
+      "Java"
+    ]
+  },
+  {
+    "id": 3,
+    "candidate": "I am a web developer who has built and deployed production websites.",
+    "expected_relevant_skills": [
+      "Web Development"
+    ]
+  },
+  {
+    "id": 4,
+    "candidate": "I am a Java developer.",
+    "expected_relevant_skills": [
+      "Java"
+    ]
+  },
+  {
+    "id": 5,
+    "candidate": "I have experience developing both web applications and Android applications.",
+    "expected_relevant_skills": [
+      "Web Development",
+      "Android Development"
+    ]
+  },
+  {
+    "id": 6,
+    "candidate": "I am a developer with programming experience.",
+    "expected_relevant_skills": []
+  },
+  {
+    "id": 7,
+    "candidate": "I have experience working on software projects, but I have not provided details about the technologies I used.",
+    "expected_relevant_skills": []
+  },
+  {
+    "id": 8,
+    "candidate": "I enjoy solving technical problems and learning new technologies.",
+    "expected_relevant_skills": []
+  }
+]
