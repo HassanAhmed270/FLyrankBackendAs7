@@ -1,0 +1,195 @@
+[
+  {
+    "id": "6d919858-4e66-49f2-92ec-e333baeca794",
+    "status": "completed",
+    "input": {
+      "candidate": "John Doe"
+    },
+    "result": {
+      "candidate_summary": "John Doe - No specific qualifications, skills, or experience information provided.",
+      "skills": [],
+      "production_experience": [],
+      "role_fit": "Insufficient information to determine role fit - no skills or experience details available.",
+      "confidence": 0
+    },
+    "error": null,
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-08-16T12:11:22.015Z",
+    "startedAt": "2026-08-16T12:11:22.505Z",
+    "completedAt": "2026-08-16T12:12:06.129Z"
+  },
+  {
+    "id": "0fd171ff-cf18-42ae-b177-626baca82417",
+    "status": "completed",
+    "input": {
+      "candidate": "John Doe"
+    },
+    "result": {
+      "candidate_summary": "Candidate John Doe with no additional information provided.",
+      "skills": [],
+      "production_experience": [],
+      "role_fit": "A role fit cannot be determined without candidate information.",
+      "confidence": 0
+    },
+    "error": null,
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-08-16T12:15:30.425Z",
+    "startedAt": "2026-08-16T12:15:31.405Z",
+    "completedAt": "2026-08-16T12:16:08.926Z"
+  },
+  {
+    "id": "d8e34adb-b7b1-4942-aef2-067abc625359",
+    "status": "completed",
+    "input": {
+      "candidate": "John Doe"
+    },
+    "result": {
+      "candidate_summary": "John Doe",
+      "skills": [],
+      "production_experience": [],
+      "role_fit": "A role fit cannot be determined without candidate information.",
+      "confidence": 0
+    },
+    "error": null,
+    "attempts": 3,
+    "maxAttempts": 3,
+    "createdAt": "2026-08-16T12:20:07.847Z",
+    "startedAt": "2026-08-16T12:20:29.042Z",
+    "completedAt": "2026-08-16T12:20:41.244Z"
+  },
+  {
+    "id": "d6745e21-5171-4304-a6da-5c6e819ebdb6",
+    "status": "failed",
+    "input": {
+      "candidate": "John Doe"
+    },
+    "result": null,
+    "error": "Model output could not be parsed or validated after repair.",
+    "attempts": 3,
+    "maxAttempts": 3,
+    "createdAt": "2026-08-16T12:27:04.916Z",
+    "startedAt": "2026-08-16T12:27:44.939Z",
+    "completedAt": "2026-08-16T12:28:12.683Z"
+  },
+  {
+    "id": "869c941a-1fed-4eca-bcfd-0a0ba6326782",
+    "status": "failed",
+    "input": {
+      "candidate": "John Doe"
+    },
+    "result": null,
+    "error": "Model output could not be parsed or validated after repair.",
+    "attempts": 3,
+    "maxAttempts": 3,
+    "createdAt": "2026-08-16T12:30:53.348Z",
+    "startedAt": "2026-08-16T12:33:02.664Z",
+    "completedAt": "2026-08-16T12:33:25.261Z"
+  },
+  {
+    "id": "46e60508-90aa-4dcc-992a-5f29a9ee3cdc",
+    "status": "completed",
+    "input": {
+      "candidate": "John Doe"
+    },
+    "result": {
+      "candidate_summary": "No candidate information was provided.",
+      "skills": [],
+      "production_experience": [],
+      "role_fit": "A role fit cannot be determined without candidate information.",
+      "confidence": 0
+    },
+    "error": null,
+    "attempts": 1,
+    "maxAttempts": 3,
+    "createdAt": "2026-08-16T12:40:24.600Z",
+    "startedAt": "2026-08-16T12:49:25.752Z",
+    "completedAt": "2026-08-16T12:49:53.564Z",
+    "claimedAt": "2026-08-16T12:49:25.752Z"
+  },
+  {
+    "id": "8ac63c30-3b49-4c26-b1b7-c50a6fcc6896",
+    "status": "completed",
+    "input": {
+      "candidate": "Ahmed"
+    },
+    "result": {
+      "candidate_summary": "Candidate information is limited to name 'Ahmed'.",
+      "skills": [],
+      "production_experience": [],
+      "role_fit": "There is not enough information to determine a fit for the Software Developer role.",
+      "confidence": 0.2
+    },
+    "error": null,
+    "attempts": 1,
+    "maxAttempts": 3,
+    "createdAt": "2026-08-16T12:40:26.638Z",
+    "startedAt": "2026-08-16T12:49:25.787Z",
+    "completedAt": "2026-08-16T12:50:22.438Z",
+    "claimedAt": "2026-08-16T12:49:25.787Z"
+  },
+  {
+    "id": "b02888ce-0d60-4b5c-af75-7bfd69861a3b",
+    "status": "completed",
+    "input": {
+      "candidate": "Ali"
+    },
+    "result": {
+      "candidate_summary": "Ali",
+      "skills": [],
+      "production_experience": [],
+      "role_fit": "There is not enough information to determine a strong fit for the role.",
+      "confidence": 0.3
+    },
+    "error": null,
+    "attempts": 1,
+    "maxAttempts": 3,
+    "createdAt": "2026-08-16T12:40:32.549Z",
+    "startedAt": "2026-08-16T12:49:25.816Z",
+    "completedAt": "2026-08-16T12:50:04.679Z",
+    "claimedAt": "2026-08-16T12:49:25.816Z"
+  },
+  {
+    "id": "42b5d433-5d41-48cb-84ea-7accba04de8f",
+    "status": "completed",
+    "input": {
+      "candidate": "John Doe"
+    },
+    "result": {
+      "candidate_summary": "John Doe",
+      "skills": [],
+      "production_experience": [],
+      "role_fit": "There is not enough information to determine a strong fit for the role.",
+      "confidence": 0.3
+    },
+    "error": null,
+    "attempts": 2,
+    "maxAttempts": 3,
+    "createdAt": "2026-08-16T12:49:47.132Z",
+    "startedAt": "2026-08-16T12:50:34.287Z",
+    "claimedAt": "2026-08-16T12:50:34.287Z",
+    "completedAt": "2026-08-16T12:51:00.994Z"
+  },
+  {
+    "id": "a5319470-8bc4-413c-a553-8a7dc73867b4",
+    "status": "completed",
+    "input": {
+      "candidate": "Ahmed"
+    },
+    "result": {
+      "candidate_summary": "Candidate named Ahmed with no additional information.",
+      "skills": [],
+      "production_experience": [],
+      "role_fit": "A role fit cannot be determined without candidate information.",
+      "confidence": 0
+    },
+    "error": null,
+    "attempts": 1,
+    "maxAttempts": 3,
+    "createdAt": "2026-08-16T12:49:47.841Z",
+    "startedAt": "2026-08-16T12:49:47.947Z",
+    "claimedAt": "2026-08-16T12:49:47.947Z",
+    "completedAt": "2026-08-16T12:50:12.492Z"
+  }
+]
